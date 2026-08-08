@@ -1,9 +1,9 @@
 %global tl_name lua-unicode-math
-%global tl_revision 79419
+%global tl_revision 79839
 
 Name:		texlive-%{tl_name}
 Epoch:		1
-Version:	0.9
+Version:	0.10
 Release:	%{tl_revision}.1
 Summary:	OpenType Math font support for LuaLaTeX
 Group:		Publishing
